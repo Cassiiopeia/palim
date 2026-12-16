@@ -246,7 +246,8 @@ jobs:
             for i in $(seq 1 40); do
               if check | grep -q '"status":"UP"'; then
                 echo "기동 확인 ($((i * 5))초)"
-                "$D" image prune -af >/dev/null 2>&1 || true
+                # 공용 NAS: palim 의 옛 이미지만 지움 (최신 2개 = 현재 + 되돌릴 것 유지)
+                "$D" images ghcr.io/cassiiopeia/palim --format '{{.Repository}}:{{.Tag}}' | grep -v ':latest$' | tail -n +3 | xargs -r "$D" rmi >/dev/null 2>&1 || true
                 exit 0
               fi
               sleep 5
