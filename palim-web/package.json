@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.14",
-    "daisyui": "^5.7.50",
+    "daisyui": "^5.8.3",
     "tailwindcss": "^4.1.14"
   }
 }
