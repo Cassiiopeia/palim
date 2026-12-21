@@ -21,5 +21,5 @@ dependencies {
 
     // 채널 API 를 흉내내 어댑터를 검증한다. 실제 인증정보 없이 페이징·인증실패·응답파싱을
     // 전부 확인할 수 있고, 실제 응답 샘플을 보관해두면 사양 변경도 감지된다(05-INTEGRATION).
-    testImplementation("org.wiremock:wiremock-standalone:3.13.2")
+    testImplementation("org.wiremock:wiremock-standalone:3.13.3")
 }
