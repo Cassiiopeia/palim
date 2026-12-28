@@ -13,7 +13,7 @@ dependencies {
     api("org.springframework:spring-web")
 
     // UUIDv7 (설계서 4.1)
-    api("com.fasterxml.uuid:java-uuid-generator:5.2.0")
+    api("com.fasterxml.uuid:java-uuid-generator:5.2.1")
 
     // SystemConfig 의 값은 jsonb 한 컬럼에 담기므로 읽는 쪽이 항상 JSON 을 파싱한다.
     // 설정을 쓰는 모든 모듈이 ConfigReader 를 통해 이 기능을 필요로 하므로 api 로 노출한다.
